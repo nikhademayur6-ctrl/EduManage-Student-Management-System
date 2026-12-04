@@ -1,0 +1,2162 @@
+{
+  "roles": [
+    {
+      "id": "role_admin",
+      "name": "ADMIN",
+      "description": "Full institutional administration privileges",
+      "permissions": [
+        "*"
+      ]
+    },
+    {
+      "id": "role_teacher",
+      "name": "TEACHER",
+      "description": "Assigned classes, attendance, examinations, grading, and assignments",
+      "permissions": [
+        "classes:read",
+        "students:read",
+        "attendance:write",
+        "exams:write",
+        "assignments:write"
+      ]
+    },
+    {
+      "id": "role_student",
+      "name": "STUDENT",
+      "description": "Personal profile, attendance, published results, fees, and assignments",
+      "permissions": [
+        "self:read",
+        "assignments:submit",
+        "announcements:read"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "usr_admin_1",
+      "email": "admin@edumanage.edu",
+      "passwordHash": "f7d5e9e6c0f166590c3f007b38356d2f:830cbeb14f7cb32bd94c1f771184fa03171d67c5bdf368f9fe6ad776dc234c1d476db02f974f6fe2d10fb303ba236ae8511fa6f368a9e9f877007db0fb173441",
+      "fullName": "Dr. Aravind Kulkarni",
+      "roleName": "ADMIN",
+      "roleId": "role_admin",
+      "phone": "+1 (555) 201-4400",
+      "isActive": true,
+      "createdAt": "2026-01-10T09:00:00.000Z"
+    },
+    {
+      "id": "usr_tch_1",
+      "email": "teacher@edumanage.edu",
+      "passwordHash": "7da81c03574e40e3b366dd580dc4e713:5d60acd1180c6c13ffc376baa26b2aadb97ddbbfde5fae633eb0353a0f2f406e23f515268024de2a35eacc228d016e268cf04c716123fa972428192f3995e03b",
+      "fullName": "Dr. Sarah Jenkins",
+      "roleName": "TEACHER",
+      "roleId": "role_teacher",
+      "phone": "+1 (555) 201-4411",
+      "isActive": true,
+      "createdAt": "2026-01-12T09:00:00.000Z"
+    },
+    {
+      "id": "usr_tch_2",
+      "email": "vikram.deshmukh@edumanage.edu",
+      "passwordHash": "7da81c03574e40e3b366dd580dc4e713:5d60acd1180c6c13ffc376baa26b2aadb97ddbbfde5fae633eb0353a0f2f406e23f515268024de2a35eacc228d016e268cf04c716123fa972428192f3995e03b",
+      "fullName": "Prof. Vikram Deshmukh",
+      "roleName": "TEACHER",
+      "roleId": "role_teacher",
+      "phone": "+1 (555) 201-4412",
+      "isActive": true,
+      "createdAt": "2026-01-14T09:00:00.000Z"
+    },
+    {
+      "id": "usr_tch_3",
+      "email": "elena.rostova@edumanage.edu",
+      "passwordHash": "7da81c03574e40e3b366dd580dc4e713:5d60acd1180c6c13ffc376baa26b2aadb97ddbbfde5fae633eb0353a0f2f406e23f515268024de2a35eacc228d016e268cf04c716123fa972428192f3995e03b",
+      "fullName": "Dr. Elena Rostova",
+      "roleName": "TEACHER",
+      "roleId": "role_teacher",
+      "phone": "+1 (555) 201-4413",
+      "isActive": true,
+      "createdAt": "2026-01-15T09:00:00.000Z"
+    },
+    {
+      "id": "usr_tch_4",
+      "email": "marcus.vance@edumanage.edu",
+      "passwordHash": "7da81c03574e40e3b366dd580dc4e713:5d60acd1180c6c13ffc376baa26b2aadb97ddbbfde5fae633eb0353a0f2f406e23f515268024de2a35eacc228d016e268cf04c716123fa972428192f3995e03b",
+      "fullName": "Prof. Marcus Vance",
+      "roleName": "TEACHER",
+      "roleId": "role_teacher",
+      "phone": "+1 (555) 201-4414",
+      "isActive": true,
+      "createdAt": "2026-01-16T09:00:00.000Z"
+    },
+    {
+      "id": "usr_stu_1",
+      "email": "student@edumanage.edu",
+      "passwordHash": "f0b03a0fdfcdc309b1f4087d271db7f8:2a8a6966a880450b07d6c1b8a1dc66ce7b24a0685ea9f8eec89cec1b441b90e69c72dec23c555449df491b5151f34b09c2f713a86dd06924e8becaa79e4f7a28",
+      "fullName": "Aarav Patel",
+      "roleName": "STUDENT",
+      "roleId": "role_student",
+      "phone": "+1 (555) 310-0100",
+      "isActive": true,
+      "createdAt": "2026-08-01T10:00:00.000Z"
+    },
+    {
+      "id": "usr_stu_2",
+      "email": "ananya.sharma@edumanage.edu",
+      "passwordHash": "f0b03a0fdfcdc309b1f4087d271db7f8:2a8a6966a880450b07d6c1b8a1dc66ce7b24a0685ea9f8eec89cec1b441b90e69c72dec23c555449df491b5151f34b09c2f713a86dd06924e8becaa79e4f7a28",
+      "fullName": "Ananya Sharma",
+      "roleName": "STUDENT",
+      "roleId": "role_student",
+      "phone": "+1 (555) 310-0101",
+      "isActive": true,
+      "createdAt": "2026-08-02T10:00:00.000Z"
+    },
+    {
+      "id": "usr_stu_3",
+      "email": "liam.oconnor@edumanage.edu",
+      "passwordHash": "f0b03a0fdfcdc309b1f4087d271db7f8:2a8a6966a880450b07d6c1b8a1dc66ce7b24a0685ea9f8eec89cec1b441b90e69c72dec23c555449df491b5151f34b09c2f713a86dd06924e8becaa79e4f7a28",
+      "fullName": "Liam OConnor",
+      "roleName": "STUDENT",
+      "roleId": "role_student",
+      "phone": "+1 (555) 310-0102",
+      "isActive": true,
+      "createdAt": "2026-08-03T10:00:00.000Z"
+    },
+    {
+      "id": "usr_stu_4",
+      "email": "sophia.chen@edumanage.edu",
+      "passwordHash": "f0b03a0fdfcdc309b1f4087d271db7f8:2a8a6966a880450b07d6c1b8a1dc66ce7b24a0685ea9f8eec89cec1b441b90e69c72dec23c555449df491b5151f34b09c2f713a86dd06924e8becaa79e4f7a28",
+      "fullName": "Sophia Chen",
+      "roleName": "STUDENT",
+      "roleId": "role_student",
+      "phone": "+1 (555) 310-0103",
+      "isActive": true,
+      "createdAt": "2026-08-04T10:00:00.000Z"
+    },
+    {
+      "id": "usr_stu_5",
+      "email": "rohan.d@edumanage.edu",
+      "passwordHash": "f0b03a0fdfcdc309b1f4087d271db7f8:2a8a6966a880450b07d6c1b8a1dc66ce7b24a0685ea9f8eec89cec1b441b90e69c72dec23c555449df491b5151f34b09c2f713a86dd06924e8becaa79e4f7a28",
+      "fullName": "Rohan Deshpande",
+      "roleName": "STUDENT",
+      "roleId": "role_student",
+      "phone": "+1 (555) 310-0104",
+      "isActive": true,
+      "createdAt": "2026-08-05T10:00:00.000Z"
+    },
+    {
+      "id": "usr_stu_6",
+      "email": "priya.nair@edumanage.edu",
+      "passwordHash": "f0b03a0fdfcdc309b1f4087d271db7f8:2a8a6966a880450b07d6c1b8a1dc66ce7b24a0685ea9f8eec89cec1b441b90e69c72dec23c555449df491b5151f34b09c2f713a86dd06924e8becaa79e4f7a28",
+      "fullName": "Priya Nair",
+      "roleName": "STUDENT",
+      "roleId": "role_student",
+      "phone": "+1 (555) 310-0105",
+      "isActive": true,
+      "createdAt": "2026-08-06T10:00:00.000Z"
+    },
+    {
+      "id": "usr_stu_7",
+      "email": "ethan.brooks@edumanage.edu",
+      "passwordHash": "f0b03a0fdfcdc309b1f4087d271db7f8:2a8a6966a880450b07d6c1b8a1dc66ce7b24a0685ea9f8eec89cec1b441b90e69c72dec23c555449df491b5151f34b09c2f713a86dd06924e8becaa79e4f7a28",
+      "fullName": "Ethan Brooks",
+      "roleName": "STUDENT",
+      "roleId": "role_student",
+      "phone": "+1 (555) 310-0106",
+      "isActive": true,
+      "createdAt": "2026-08-07T10:00:00.000Z"
+    },
+    {
+      "id": "usr_stu_8",
+      "email": "zoya.khan@edumanage.edu",
+      "passwordHash": "f0b03a0fdfcdc309b1f4087d271db7f8:2a8a6966a880450b07d6c1b8a1dc66ce7b24a0685ea9f8eec89cec1b441b90e69c72dec23c555449df491b5151f34b09c2f713a86dd06924e8becaa79e4f7a28",
+      "fullName": "Zoya Khan",
+      "roleName": "STUDENT",
+      "roleId": "role_student",
+      "phone": "+1 (555) 310-0107",
+      "isActive": true,
+      "createdAt": "2026-08-08T10:00:00.000Z"
+    },
+    {
+      "id": "usr_stu_9",
+      "email": "daniel.kim@edumanage.edu",
+      "passwordHash": "f0b03a0fdfcdc309b1f4087d271db7f8:2a8a6966a880450b07d6c1b8a1dc66ce7b24a0685ea9f8eec89cec1b441b90e69c72dec23c555449df491b5151f34b09c2f713a86dd06924e8becaa79e4f7a28",
+      "fullName": "Daniel Kim",
+      "roleName": "STUDENT",
+      "roleId": "role_student",
+      "phone": "+1 (555) 310-0108",
+      "isActive": true,
+      "createdAt": "2026-08-01T10:00:00.000Z"
+    },
+    {
+      "id": "usr_stu_10",
+      "email": "ishita.verma@edumanage.edu",
+      "passwordHash": "f0b03a0fdfcdc309b1f4087d271db7f8:2a8a6966a880450b07d6c1b8a1dc66ce7b24a0685ea9f8eec89cec1b441b90e69c72dec23c555449df491b5151f34b09c2f713a86dd06924e8becaa79e4f7a28",
+      "fullName": "Ishita Verma",
+      "roleName": "STUDENT",
+      "roleId": "role_student",
+      "phone": "+1 (555) 310-0109",
+      "isActive": true,
+      "createdAt": "2026-08-02T10:00:00.000Z"
+    }
+  ],
+  "academicYears": [
+    {
+      "id": "ay_2024",
+      "name": "2024-2025",
+      "startDate": "2024-08-01",
+      "endDate": "2025-05-30",
+      "isCurrent": false
+    },
+    {
+      "id": "ay_2025",
+      "name": "2025-2026",
+      "startDate": "2025-08-01",
+      "endDate": "2026-05-30",
+      "isCurrent": false
+    },
+    {
+      "id": "ay_2026",
+      "name": "2026-2027",
+      "startDate": "2026-08-01",
+      "endDate": "2027-05-30",
+      "isCurrent": true
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept_cs",
+      "code": "CSE",
+      "name": "Computer Science & Engineering",
+      "headName": "Dr. Sarah Jenkins",
+      "description": "Software engineering, algorithms, distributed systems, and cloud architecture."
+    },
+    {
+      "id": "dept_ds",
+      "code": "DSAI",
+      "name": "Data Science & AI",
+      "headName": "Prof. Vikram Deshmukh",
+      "description": "Applied machine learning, statistical modeling, and neural computing."
+    },
+    {
+      "id": "dept_ec",
+      "code": "ECE",
+      "name": "Electronics & Communication",
+      "headName": "Dr. Elena Rostova",
+      "description": "Embedded hardware, VLSI systems, and signal processing."
+    },
+    {
+      "id": "dept_ba",
+      "code": "BBA",
+      "name": "Business Administration",
+      "headName": "Prof. Marcus Vance",
+      "description": "Strategic management, corporate finance, and entrepreneurship."
+    }
+  ],
+  "courses": [
+    {
+      "id": "course_btech_cs",
+      "code": "BTECH-CS",
+      "name": "B.Tech Computer Science",
+      "credits": 160,
+      "duration": "4 Years",
+      "departmentId": "dept_cs"
+    },
+    {
+      "id": "course_msc_ds",
+      "code": "MSC-DS",
+      "name": "M.Sc Data Science & AI",
+      "credits": 80,
+      "duration": "2 Years",
+      "departmentId": "dept_ds"
+    },
+    {
+      "id": "course_btech_ec",
+      "code": "BTECH-EC",
+      "name": "B.Tech Electronics & Comm.",
+      "credits": 160,
+      "duration": "4 Years",
+      "departmentId": "dept_ec"
+    },
+    {
+      "id": "course_bba",
+      "code": "BBA-GEN",
+      "name": "Bachelor of Business Admin",
+      "credits": 120,
+      "duration": "3 Years",
+      "departmentId": "dept_ba"
+    }
+  ],
+  "classes": [
+    {
+      "id": "cls_cse_3a",
+      "name": "CSE-3",
+      "section": "A",
+      "semester": 5,
+      "roomNumber": "Tech Block 301",
+      "capacity": 45,
+      "departmentId": "dept_cs",
+      "courseId": "course_btech_cs",
+      "academicYearId": "ay_2026",
+      "classTeacherId": "tch_1"
+    },
+    {
+      "id": "cls_ds_1a",
+      "name": "DS-1",
+      "section": "A",
+      "semester": 1,
+      "roomNumber": "AI Lab 104",
+      "capacity": 35,
+      "departmentId": "dept_ds",
+      "courseId": "course_msc_ds",
+      "academicYearId": "ay_2026",
+      "classTeacherId": "tch_2"
+    },
+    {
+      "id": "cls_ece_2a",
+      "name": "ECE-2",
+      "section": "A",
+      "semester": 3,
+      "roomNumber": "Hardware Wing 202",
+      "capacity": 40,
+      "departmentId": "dept_ec",
+      "courseId": "course_btech_ec",
+      "academicYearId": "ay_2026",
+      "classTeacherId": "tch_3"
+    },
+    {
+      "id": "cls_bba_1a",
+      "name": "BBA-1",
+      "section": "A",
+      "semester": 1,
+      "roomNumber": "Commerce Hall 108",
+      "capacity": 50,
+      "departmentId": "dept_ba",
+      "courseId": "course_bba",
+      "academicYearId": "ay_2026",
+      "classTeacherId": "tch_4"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "sub_cs301",
+      "code": "CS301",
+      "name": "Design & Analysis of Algorithms",
+      "credits": 4,
+      "courseId": "course_btech_cs",
+      "teacherId": "tch_1"
+    },
+    {
+      "id": "sub_cs302",
+      "code": "CS302",
+      "name": "Database Management Systems",
+      "credits": 4,
+      "courseId": "course_btech_cs",
+      "teacherId": "tch_1"
+    },
+    {
+      "id": "sub_cs303",
+      "code": "CS303",
+      "name": "Full-Stack Web Architecture",
+      "credits": 4,
+      "courseId": "course_btech_cs",
+      "teacherId": "tch_2"
+    },
+    {
+      "id": "sub_ds401",
+      "code": "DS401",
+      "name": "Applied Machine Learning",
+      "credits": 4,
+      "courseId": "course_msc_ds",
+      "teacherId": "tch_2"
+    },
+    {
+      "id": "sub_ec201",
+      "code": "EC201",
+      "name": "Digital Signal Processing",
+      "credits": 4,
+      "courseId": "course_btech_ec",
+      "teacherId": "tch_3"
+    },
+    {
+      "id": "sub_ba101",
+      "code": "BA101",
+      "name": "Corporate Financial Accounting",
+      "credits": 3,
+      "courseId": "course_bba",
+      "teacherId": "tch_4"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "tch_1",
+      "teacherCode": "FAC-1001",
+      "userId": "usr_tch_1",
+      "fullName": "Dr. Sarah Jenkins",
+      "email": "teacher@edumanage.edu",
+      "contactNumber": "+1 (555) 201-4411",
+      "qualification": "Ph.D. Computer Science (MIT)",
+      "joiningDate": "2022-07-15",
+      "employmentStatus": "ACTIVE",
+      "departmentId": "dept_cs"
+    },
+    {
+      "id": "tch_2",
+      "teacherCode": "FAC-1002",
+      "userId": "usr_tch_2",
+      "fullName": "Prof. Vikram Deshmukh",
+      "email": "vikram.deshmukh@edumanage.edu",
+      "contactNumber": "+1 (555) 201-4412",
+      "qualification": "M.Tech AI & Data Science (IIT Bombay)",
+      "joiningDate": "2023-01-10",
+      "employmentStatus": "ACTIVE",
+      "departmentId": "dept_ds"
+    },
+    {
+      "id": "tch_3",
+      "teacherCode": "FAC-1003",
+      "userId": "usr_tch_3",
+      "fullName": "Dr. Elena Rostova",
+      "email": "elena.rostova@edumanage.edu",
+      "contactNumber": "+1 (555) 201-4413",
+      "qualification": "Ph.D. VLSI & Embedded Systems",
+      "joiningDate": "2021-08-20",
+      "employmentStatus": "ACTIVE",
+      "departmentId": "dept_ec"
+    },
+    {
+      "id": "tch_4",
+      "teacherCode": "FAC-1004",
+      "userId": "usr_tch_4",
+      "fullName": "Prof. Marcus Vance",
+      "email": "marcus.vance@edumanage.edu",
+      "contactNumber": "+1 (555) 201-4414",
+      "qualification": "MBA Finance & Strategy (Wharton)",
+      "joiningDate": "2024-02-01",
+      "employmentStatus": "ACTIVE",
+      "departmentId": "dept_ba"
+    }
+  ],
+  "students": [
+    {
+      "id": "stu_1",
+      "studentCode": "EDU-2026-001",
+      "userId": "usr_stu_1",
+      "fullName": "Aarav Patel",
+      "email": "student@edumanage.edu",
+      "phone": "+1 (555) 310-0100",
+      "dateOfBirth": "2004-01-15",
+      "gender": "MALE",
+      "address": "120 University Avenue, Campus North",
+      "admissionDate": "2026-08-01",
+      "rollNumber": "CSE3A-01",
+      "guardianName": "Rajesh Patel",
+      "guardianContact": "+1 (555) 490-0200",
+      "status": "ACTIVE",
+      "departmentId": "dept_cs",
+      "courseId": "course_btech_cs",
+      "classId": "cls_cse_3a",
+      "academicYearId": "ay_2026"
+    },
+    {
+      "id": "stu_2",
+      "studentCode": "EDU-2026-002",
+      "userId": "usr_stu_2",
+      "fullName": "Ananya Sharma",
+      "email": "ananya.sharma@edumanage.edu",
+      "phone": "+1 (555) 310-0101",
+      "dateOfBirth": "2005-02-15",
+      "gender": "FEMALE",
+      "address": "134 University Avenue, Campus North",
+      "admissionDate": "2026-08-01",
+      "rollNumber": "CSE3A-02",
+      "guardianName": "Meera Sharma",
+      "guardianContact": "+1 (555) 490-0201",
+      "status": "ACTIVE",
+      "departmentId": "dept_cs",
+      "courseId": "course_btech_cs",
+      "classId": "cls_cse_3a",
+      "academicYearId": "ay_2026"
+    },
+    {
+      "id": "stu_3",
+      "studentCode": "EDU-2026-003",
+      "userId": "usr_stu_3",
+      "fullName": "Liam OConnor",
+      "email": "liam.oconnor@edumanage.edu",
+      "phone": "+1 (555) 310-0102",
+      "dateOfBirth": "2006-03-15",
+      "gender": "MALE",
+      "address": "148 University Avenue, Campus North",
+      "admissionDate": "2026-08-01",
+      "rollNumber": "CSE3A-03",
+      "guardianName": "Patrick OConnor",
+      "guardianContact": "+1 (555) 490-0202",
+      "status": "ACTIVE",
+      "departmentId": "dept_cs",
+      "courseId": "course_btech_cs",
+      "classId": "cls_cse_3a",
+      "academicYearId": "ay_2026"
+    },
+    {
+      "id": "stu_4",
+      "studentCode": "EDU-2026-004",
+      "userId": "usr_stu_4",
+      "fullName": "Sophia Chen",
+      "email": "sophia.chen@edumanage.edu",
+      "phone": "+1 (555) 310-0103",
+      "dateOfBirth": "2004-04-15",
+      "gender": "FEMALE",
+      "address": "162 University Avenue, Campus North",
+      "admissionDate": "2026-08-01",
+      "rollNumber": "CSE3A-04",
+      "guardianName": "Wei Chen",
+      "guardianContact": "+1 (555) 490-0203",
+      "status": "ACTIVE",
+      "departmentId": "dept_cs",
+      "courseId": "course_btech_cs",
+      "classId": "cls_cse_3a",
+      "academicYearId": "ay_2026"
+    },
+    {
+      "id": "stu_5",
+      "studentCode": "EDU-2026-005",
+      "userId": "usr_stu_5",
+      "fullName": "Rohan Deshpande",
+      "email": "rohan.d@edumanage.edu",
+      "phone": "+1 (555) 310-0104",
+      "dateOfBirth": "2005-05-15",
+      "gender": "MALE",
+      "address": "176 University Avenue, Campus North",
+      "admissionDate": "2026-08-01",
+      "rollNumber": "CSE3A-05",
+      "guardianName": "Suresh Deshpande",
+      "guardianContact": "+1 (555) 490-0204",
+      "status": "ACTIVE",
+      "departmentId": "dept_cs",
+      "courseId": "course_btech_cs",
+      "classId": "cls_cse_3a",
+      "academicYearId": "ay_2026"
+    },
+    {
+      "id": "stu_6",
+      "studentCode": "EDU-2026-006",
+      "userId": "usr_stu_6",
+      "fullName": "Priya Nair",
+      "email": "priya.nair@edumanage.edu",
+      "phone": "+1 (555) 310-0105",
+      "dateOfBirth": "2006-06-15",
+      "gender": "FEMALE",
+      "address": "190 University Avenue, Campus North",
+      "admissionDate": "2026-08-01",
+      "rollNumber": "DS1A-01",
+      "guardianName": "Arjun Nair",
+      "guardianContact": "+1 (555) 490-0205",
+      "status": "ACTIVE",
+      "departmentId": "dept_ds",
+      "courseId": "course_msc_ds",
+      "classId": "cls_ds_1a",
+      "academicYearId": "ay_2026"
+    },
+    {
+      "id": "stu_7",
+      "studentCode": "EDU-2026-007",
+      "userId": "usr_stu_7",
+      "fullName": "Ethan Brooks",
+      "email": "ethan.brooks@edumanage.edu",
+      "phone": "+1 (555) 310-0106",
+      "dateOfBirth": "2004-07-15",
+      "gender": "MALE",
+      "address": "204 University Avenue, Campus North",
+      "admissionDate": "2026-08-01",
+      "rollNumber": "DS1A-02",
+      "guardianName": "Claire Brooks",
+      "guardianContact": "+1 (555) 490-0206",
+      "status": "ACTIVE",
+      "departmentId": "dept_ds",
+      "courseId": "course_msc_ds",
+      "classId": "cls_ds_1a",
+      "academicYearId": "ay_2026"
+    },
+    {
+      "id": "stu_8",
+      "studentCode": "EDU-2026-008",
+      "userId": "usr_stu_8",
+      "fullName": "Zoya Khan",
+      "email": "zoya.khan@edumanage.edu",
+      "phone": "+1 (555) 310-0107",
+      "dateOfBirth": "2005-08-15",
+      "gender": "FEMALE",
+      "address": "218 University Avenue, Campus North",
+      "admissionDate": "2026-08-01",
+      "rollNumber": "ECE2A-01",
+      "guardianName": "Imran Khan",
+      "guardianContact": "+1 (555) 490-0207",
+      "status": "ACTIVE",
+      "departmentId": "dept_ec",
+      "courseId": "course_btech_ec",
+      "classId": "cls_ece_2a",
+      "academicYearId": "ay_2026"
+    },
+    {
+      "id": "stu_9",
+      "studentCode": "EDU-2026-009",
+      "userId": "usr_stu_9",
+      "fullName": "Daniel Kim",
+      "email": "daniel.kim@edumanage.edu",
+      "phone": "+1 (555) 310-0108",
+      "dateOfBirth": "2006-01-15",
+      "gender": "MALE",
+      "address": "232 University Avenue, Campus North",
+      "admissionDate": "2026-08-01",
+      "rollNumber": "ECE2A-02",
+      "guardianName": "Ji-hoon Kim",
+      "guardianContact": "+1 (555) 490-0208",
+      "status": "ACTIVE",
+      "departmentId": "dept_ec",
+      "courseId": "course_btech_ec",
+      "classId": "cls_ece_2a",
+      "academicYearId": "ay_2026"
+    },
+    {
+      "id": "stu_10",
+      "studentCode": "EDU-2026-010",
+      "userId": "usr_stu_10",
+      "fullName": "Ishita Verma",
+      "email": "ishita.verma@edumanage.edu",
+      "phone": "+1 (555) 310-0109",
+      "dateOfBirth": "2004-02-15",
+      "gender": "FEMALE",
+      "address": "246 University Avenue, Campus North",
+      "admissionDate": "2026-08-01",
+      "rollNumber": "BBA1A-01",
+      "guardianName": "Alok Verma",
+      "guardianContact": "+1 (555) 490-0209",
+      "status": "ACTIVE",
+      "departmentId": "dept_ba",
+      "courseId": "course_bba",
+      "classId": "cls_bba_1a",
+      "academicYearId": "ay_2026"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "att_2026-11-28_stu_1",
+      "date": "2026-11-28",
+      "status": "PRESENT",
+      "studentId": "stu_1",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-28T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-28_stu_2",
+      "date": "2026-11-28",
+      "status": "PRESENT",
+      "studentId": "stu_2",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-28T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-28_stu_3",
+      "date": "2026-11-28",
+      "status": "PRESENT",
+      "studentId": "stu_3",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-28T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-28_stu_4",
+      "date": "2026-11-28",
+      "status": "EXCUSED",
+      "studentId": "stu_4",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-28T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-28_stu_5",
+      "date": "2026-11-28",
+      "status": "PRESENT",
+      "studentId": "stu_5",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-28T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-28_stu_6",
+      "date": "2026-11-28",
+      "status": "ABSENT",
+      "remarks": "Parent notified",
+      "studentId": "stu_6",
+      "classId": "cls_ds_1a",
+      "teacherId": "tch_2",
+      "createdAt": "2026-11-28T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-28_stu_7",
+      "date": "2026-11-28",
+      "status": "PRESENT",
+      "studentId": "stu_7",
+      "classId": "cls_ds_1a",
+      "teacherId": "tch_2",
+      "createdAt": "2026-11-28T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-28_stu_8",
+      "date": "2026-11-28",
+      "status": "PRESENT",
+      "studentId": "stu_8",
+      "classId": "cls_ece_2a",
+      "teacherId": "tch_3",
+      "createdAt": "2026-11-28T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-28_stu_9",
+      "date": "2026-11-28",
+      "status": "PRESENT",
+      "studentId": "stu_9",
+      "classId": "cls_ece_2a",
+      "teacherId": "tch_3",
+      "createdAt": "2026-11-28T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-28_stu_10",
+      "date": "2026-11-28",
+      "status": "PRESENT",
+      "studentId": "stu_10",
+      "classId": "cls_bba_1a",
+      "teacherId": "tch_4",
+      "createdAt": "2026-11-28T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-29_stu_1",
+      "date": "2026-11-29",
+      "status": "LATE",
+      "remarks": "Arrived 10m late",
+      "studentId": "stu_1",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-29T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-29_stu_2",
+      "date": "2026-11-29",
+      "status": "PRESENT",
+      "studentId": "stu_2",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-29T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-29_stu_3",
+      "date": "2026-11-29",
+      "status": "PRESENT",
+      "studentId": "stu_3",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-29T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-29_stu_4",
+      "date": "2026-11-29",
+      "status": "PRESENT",
+      "studentId": "stu_4",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-29T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-29_stu_5",
+      "date": "2026-11-29",
+      "status": "EXCUSED",
+      "studentId": "stu_5",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-29T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-29_stu_6",
+      "date": "2026-11-29",
+      "status": "PRESENT",
+      "studentId": "stu_6",
+      "classId": "cls_ds_1a",
+      "teacherId": "tch_2",
+      "createdAt": "2026-11-29T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-29_stu_7",
+      "date": "2026-11-29",
+      "status": "ABSENT",
+      "remarks": "Parent notified",
+      "studentId": "stu_7",
+      "classId": "cls_ds_1a",
+      "teacherId": "tch_2",
+      "createdAt": "2026-11-29T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-29_stu_8",
+      "date": "2026-11-29",
+      "status": "PRESENT",
+      "studentId": "stu_8",
+      "classId": "cls_ece_2a",
+      "teacherId": "tch_3",
+      "createdAt": "2026-11-29T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-29_stu_9",
+      "date": "2026-11-29",
+      "status": "PRESENT",
+      "studentId": "stu_9",
+      "classId": "cls_ece_2a",
+      "teacherId": "tch_3",
+      "createdAt": "2026-11-29T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-29_stu_10",
+      "date": "2026-11-29",
+      "status": "PRESENT",
+      "studentId": "stu_10",
+      "classId": "cls_bba_1a",
+      "teacherId": "tch_4",
+      "createdAt": "2026-11-29T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-30_stu_1",
+      "date": "2026-11-30",
+      "status": "PRESENT",
+      "studentId": "stu_1",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-30T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-30_stu_2",
+      "date": "2026-11-30",
+      "status": "LATE",
+      "remarks": "Arrived 10m late",
+      "studentId": "stu_2",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-30T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-30_stu_3",
+      "date": "2026-11-30",
+      "status": "PRESENT",
+      "studentId": "stu_3",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-30T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-30_stu_4",
+      "date": "2026-11-30",
+      "status": "PRESENT",
+      "studentId": "stu_4",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-30T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-30_stu_5",
+      "date": "2026-11-30",
+      "status": "PRESENT",
+      "studentId": "stu_5",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-30T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-30_stu_6",
+      "date": "2026-11-30",
+      "status": "EXCUSED",
+      "studentId": "stu_6",
+      "classId": "cls_ds_1a",
+      "teacherId": "tch_2",
+      "createdAt": "2026-11-30T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-30_stu_7",
+      "date": "2026-11-30",
+      "status": "PRESENT",
+      "studentId": "stu_7",
+      "classId": "cls_ds_1a",
+      "teacherId": "tch_2",
+      "createdAt": "2026-11-30T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-30_stu_8",
+      "date": "2026-11-30",
+      "status": "ABSENT",
+      "remarks": "Parent notified",
+      "studentId": "stu_8",
+      "classId": "cls_ece_2a",
+      "teacherId": "tch_3",
+      "createdAt": "2026-11-30T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-30_stu_9",
+      "date": "2026-11-30",
+      "status": "PRESENT",
+      "studentId": "stu_9",
+      "classId": "cls_ece_2a",
+      "teacherId": "tch_3",
+      "createdAt": "2026-11-30T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-11-30_stu_10",
+      "date": "2026-11-30",
+      "status": "PRESENT",
+      "studentId": "stu_10",
+      "classId": "cls_bba_1a",
+      "teacherId": "tch_4",
+      "createdAt": "2026-11-30T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-01_stu_1",
+      "date": "2026-12-01",
+      "status": "PRESENT",
+      "studentId": "stu_1",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-01T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-01_stu_2",
+      "date": "2026-12-01",
+      "status": "PRESENT",
+      "studentId": "stu_2",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-01T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-01_stu_3",
+      "date": "2026-12-01",
+      "status": "LATE",
+      "remarks": "Arrived 10m late",
+      "studentId": "stu_3",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-01T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-01_stu_4",
+      "date": "2026-12-01",
+      "status": "PRESENT",
+      "studentId": "stu_4",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-01T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-01_stu_5",
+      "date": "2026-12-01",
+      "status": "PRESENT",
+      "studentId": "stu_5",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-01T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-01_stu_6",
+      "date": "2026-12-01",
+      "status": "PRESENT",
+      "studentId": "stu_6",
+      "classId": "cls_ds_1a",
+      "teacherId": "tch_2",
+      "createdAt": "2026-12-01T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-01_stu_7",
+      "date": "2026-12-01",
+      "status": "EXCUSED",
+      "studentId": "stu_7",
+      "classId": "cls_ds_1a",
+      "teacherId": "tch_2",
+      "createdAt": "2026-12-01T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-01_stu_8",
+      "date": "2026-12-01",
+      "status": "PRESENT",
+      "studentId": "stu_8",
+      "classId": "cls_ece_2a",
+      "teacherId": "tch_3",
+      "createdAt": "2026-12-01T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-01_stu_9",
+      "date": "2026-12-01",
+      "status": "ABSENT",
+      "remarks": "Parent notified",
+      "studentId": "stu_9",
+      "classId": "cls_ece_2a",
+      "teacherId": "tch_3",
+      "createdAt": "2026-12-01T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-01_stu_10",
+      "date": "2026-12-01",
+      "status": "PRESENT",
+      "studentId": "stu_10",
+      "classId": "cls_bba_1a",
+      "teacherId": "tch_4",
+      "createdAt": "2026-12-01T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-02_stu_1",
+      "date": "2026-12-02",
+      "status": "PRESENT",
+      "studentId": "stu_1",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-02T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-02_stu_2",
+      "date": "2026-12-02",
+      "status": "PRESENT",
+      "studentId": "stu_2",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-02T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-02_stu_3",
+      "date": "2026-12-02",
+      "status": "PRESENT",
+      "studentId": "stu_3",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-02T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-02_stu_4",
+      "date": "2026-12-02",
+      "status": "LATE",
+      "remarks": "Arrived 10m late",
+      "studentId": "stu_4",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-02T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-02_stu_5",
+      "date": "2026-12-02",
+      "status": "PRESENT",
+      "studentId": "stu_5",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-02T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-02_stu_6",
+      "date": "2026-12-02",
+      "status": "PRESENT",
+      "studentId": "stu_6",
+      "classId": "cls_ds_1a",
+      "teacherId": "tch_2",
+      "createdAt": "2026-12-02T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-02_stu_7",
+      "date": "2026-12-02",
+      "status": "PRESENT",
+      "studentId": "stu_7",
+      "classId": "cls_ds_1a",
+      "teacherId": "tch_2",
+      "createdAt": "2026-12-02T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-02_stu_8",
+      "date": "2026-12-02",
+      "status": "EXCUSED",
+      "studentId": "stu_8",
+      "classId": "cls_ece_2a",
+      "teacherId": "tch_3",
+      "createdAt": "2026-12-02T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-02_stu_9",
+      "date": "2026-12-02",
+      "status": "PRESENT",
+      "studentId": "stu_9",
+      "classId": "cls_ece_2a",
+      "teacherId": "tch_3",
+      "createdAt": "2026-12-02T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-02_stu_10",
+      "date": "2026-12-02",
+      "status": "ABSENT",
+      "remarks": "Parent notified",
+      "studentId": "stu_10",
+      "classId": "cls_bba_1a",
+      "teacherId": "tch_4",
+      "createdAt": "2026-12-02T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-03_stu_1",
+      "date": "2026-12-03",
+      "status": "PRESENT",
+      "studentId": "stu_1",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-03T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-03_stu_2",
+      "date": "2026-12-03",
+      "status": "PRESENT",
+      "studentId": "stu_2",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-03T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-03_stu_3",
+      "date": "2026-12-03",
+      "status": "PRESENT",
+      "studentId": "stu_3",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-03T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-03_stu_4",
+      "date": "2026-12-03",
+      "status": "PRESENT",
+      "studentId": "stu_4",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-03T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-03_stu_5",
+      "date": "2026-12-03",
+      "status": "LATE",
+      "remarks": "Arrived 10m late",
+      "studentId": "stu_5",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-03T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-03_stu_6",
+      "date": "2026-12-03",
+      "status": "PRESENT",
+      "studentId": "stu_6",
+      "classId": "cls_ds_1a",
+      "teacherId": "tch_2",
+      "createdAt": "2026-12-03T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-03_stu_7",
+      "date": "2026-12-03",
+      "status": "PRESENT",
+      "studentId": "stu_7",
+      "classId": "cls_ds_1a",
+      "teacherId": "tch_2",
+      "createdAt": "2026-12-03T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-03_stu_8",
+      "date": "2026-12-03",
+      "status": "PRESENT",
+      "studentId": "stu_8",
+      "classId": "cls_ece_2a",
+      "teacherId": "tch_3",
+      "createdAt": "2026-12-03T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-03_stu_9",
+      "date": "2026-12-03",
+      "status": "EXCUSED",
+      "studentId": "stu_9",
+      "classId": "cls_ece_2a",
+      "teacherId": "tch_3",
+      "createdAt": "2026-12-03T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-03_stu_10",
+      "date": "2026-12-03",
+      "status": "PRESENT",
+      "studentId": "stu_10",
+      "classId": "cls_bba_1a",
+      "teacherId": "tch_4",
+      "createdAt": "2026-12-03T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-04_stu_1",
+      "date": "2026-12-04",
+      "status": "ABSENT",
+      "remarks": "Parent notified",
+      "studentId": "stu_1",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-04T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-04_stu_2",
+      "date": "2026-12-04",
+      "status": "PRESENT",
+      "studentId": "stu_2",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-04T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-04_stu_3",
+      "date": "2026-12-04",
+      "status": "PRESENT",
+      "studentId": "stu_3",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-04T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-04_stu_4",
+      "date": "2026-12-04",
+      "status": "PRESENT",
+      "studentId": "stu_4",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-04T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-04_stu_5",
+      "date": "2026-12-04",
+      "status": "PRESENT",
+      "studentId": "stu_5",
+      "classId": "cls_cse_3a",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-04T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-04_stu_6",
+      "date": "2026-12-04",
+      "status": "LATE",
+      "remarks": "Arrived 10m late",
+      "studentId": "stu_6",
+      "classId": "cls_ds_1a",
+      "teacherId": "tch_2",
+      "createdAt": "2026-12-04T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-04_stu_7",
+      "date": "2026-12-04",
+      "status": "PRESENT",
+      "studentId": "stu_7",
+      "classId": "cls_ds_1a",
+      "teacherId": "tch_2",
+      "createdAt": "2026-12-04T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-04_stu_8",
+      "date": "2026-12-04",
+      "status": "PRESENT",
+      "studentId": "stu_8",
+      "classId": "cls_ece_2a",
+      "teacherId": "tch_3",
+      "createdAt": "2026-12-04T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-04_stu_9",
+      "date": "2026-12-04",
+      "status": "PRESENT",
+      "studentId": "stu_9",
+      "classId": "cls_ece_2a",
+      "teacherId": "tch_3",
+      "createdAt": "2026-12-04T09:15:00.000Z"
+    },
+    {
+      "id": "att_2026-12-04_stu_10",
+      "date": "2026-12-04",
+      "status": "EXCUSED",
+      "studentId": "stu_10",
+      "classId": "cls_bba_1a",
+      "teacherId": "tch_4",
+      "createdAt": "2026-12-04T09:15:00.000Z"
+    }
+  ],
+  "examinations": [
+    {
+      "id": "exam_mid_fall",
+      "title": "Mid-Term Assessment — Fall 2026",
+      "examType": "Mid-Term",
+      "startDate": "2026-11-20",
+      "endDate": "2026-11-24",
+      "status": "PUBLISHED",
+      "classId": "cls_cse_3a",
+      "academicYearId": "ay_2026",
+      "subjects": [
+        {
+          "id": "exsub_1",
+          "examinationId": "exam_mid_fall",
+          "subjectId": "sub_cs301",
+          "examDate": "2026-11-20",
+          "maxMarks": 100,
+          "passMarks": 40
+        },
+        {
+          "id": "exsub_2",
+          "examinationId": "exam_mid_fall",
+          "subjectId": "sub_cs302",
+          "examDate": "2026-11-22",
+          "maxMarks": 100,
+          "passMarks": 40
+        },
+        {
+          "id": "exsub_3",
+          "examinationId": "exam_mid_fall",
+          "subjectId": "sub_cs303",
+          "examDate": "2026-11-24",
+          "maxMarks": 100,
+          "passMarks": 40
+        }
+      ]
+    },
+    {
+      "id": "exam_final_fall",
+      "title": "End-Semester Theory Examinations",
+      "examType": "Final",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-24",
+      "status": "UPCOMING",
+      "classId": "cls_cse_3a",
+      "academicYearId": "ay_2026",
+      "subjects": [
+        {
+          "id": "exsub_4",
+          "examinationId": "exam_final_fall",
+          "subjectId": "sub_cs301",
+          "examDate": "2026-12-16",
+          "maxMarks": 100,
+          "passMarks": 40
+        },
+        {
+          "id": "exsub_5",
+          "examinationId": "exam_final_fall",
+          "subjectId": "sub_cs302",
+          "examDate": "2026-12-19",
+          "maxMarks": 100,
+          "passMarks": 40
+        }
+      ]
+    },
+    {
+      "id": "exam_ds_unit",
+      "title": "Machine Learning Practical Evaluation",
+      "examType": "Practical",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-10",
+      "status": "UPCOMING",
+      "classId": "cls_ds_1a",
+      "academicYearId": "ay_2026",
+      "subjects": [
+        {
+          "id": "exsub_6",
+          "examinationId": "exam_ds_unit",
+          "subjectId": "sub_ds401",
+          "examDate": "2026-12-09",
+          "maxMarks": 100,
+          "passMarks": 45
+        }
+      ]
+    }
+  ],
+  "examResults": [
+    {
+      "id": "res_exsub_1_stu_1",
+      "examinationId": "exam_mid_fall",
+      "examSubjectId": "exsub_1",
+      "subjectId": "sub_cs301",
+      "studentId": "stu_1",
+      "marksObtained": 92,
+      "maxMarks": 100,
+      "percentage": 92,
+      "grade": "A+",
+      "passed": true,
+      "published": true,
+      "remarks": "Good analytical performance"
+    },
+    {
+      "id": "res_exsub_2_stu_1",
+      "examinationId": "exam_mid_fall",
+      "examSubjectId": "exsub_2",
+      "subjectId": "sub_cs302",
+      "studentId": "stu_1",
+      "marksObtained": 88,
+      "maxMarks": 100,
+      "percentage": 88,
+      "grade": "A",
+      "passed": true,
+      "published": true,
+      "remarks": "Good analytical performance"
+    },
+    {
+      "id": "res_exsub_3_stu_1",
+      "examinationId": "exam_mid_fall",
+      "examSubjectId": "exsub_3",
+      "subjectId": "sub_cs303",
+      "studentId": "stu_1",
+      "marksObtained": 95,
+      "maxMarks": 100,
+      "percentage": 95,
+      "grade": "A+",
+      "passed": true,
+      "published": true,
+      "remarks": "Good analytical performance"
+    },
+    {
+      "id": "res_exsub_1_stu_2",
+      "examinationId": "exam_mid_fall",
+      "examSubjectId": "exsub_1",
+      "subjectId": "sub_cs301",
+      "studentId": "stu_2",
+      "marksObtained": 85,
+      "maxMarks": 100,
+      "percentage": 85,
+      "grade": "A",
+      "passed": true,
+      "published": true,
+      "remarks": "Good analytical performance"
+    },
+    {
+      "id": "res_exsub_2_stu_2",
+      "examinationId": "exam_mid_fall",
+      "examSubjectId": "exsub_2",
+      "subjectId": "sub_cs302",
+      "studentId": "stu_2",
+      "marksObtained": 91,
+      "maxMarks": 100,
+      "percentage": 91,
+      "grade": "A+",
+      "passed": true,
+      "published": true,
+      "remarks": "Good analytical performance"
+    },
+    {
+      "id": "res_exsub_3_stu_2",
+      "examinationId": "exam_mid_fall",
+      "examSubjectId": "exsub_3",
+      "subjectId": "sub_cs303",
+      "studentId": "stu_2",
+      "marksObtained": 87,
+      "maxMarks": 100,
+      "percentage": 87,
+      "grade": "A",
+      "passed": true,
+      "published": true,
+      "remarks": "Good analytical performance"
+    },
+    {
+      "id": "res_exsub_1_stu_3",
+      "examinationId": "exam_mid_fall",
+      "examSubjectId": "exsub_1",
+      "subjectId": "sub_cs301",
+      "studentId": "stu_3",
+      "marksObtained": 76,
+      "maxMarks": 100,
+      "percentage": 76,
+      "grade": "B+",
+      "passed": true,
+      "published": true,
+      "remarks": "Good analytical performance"
+    },
+    {
+      "id": "res_exsub_2_stu_3",
+      "examinationId": "exam_mid_fall",
+      "examSubjectId": "exsub_2",
+      "subjectId": "sub_cs302",
+      "studentId": "stu_3",
+      "marksObtained": 72,
+      "maxMarks": 100,
+      "percentage": 72,
+      "grade": "B+",
+      "passed": true,
+      "published": true,
+      "remarks": "Good analytical performance"
+    },
+    {
+      "id": "res_exsub_3_stu_3",
+      "examinationId": "exam_mid_fall",
+      "examSubjectId": "exsub_3",
+      "subjectId": "sub_cs303",
+      "studentId": "stu_3",
+      "marksObtained": 81,
+      "maxMarks": 100,
+      "percentage": 81,
+      "grade": "A",
+      "passed": true,
+      "published": true,
+      "remarks": "Good analytical performance"
+    },
+    {
+      "id": "res_exsub_1_stu_4",
+      "examinationId": "exam_mid_fall",
+      "examSubjectId": "exsub_1",
+      "subjectId": "sub_cs301",
+      "studentId": "stu_4",
+      "marksObtained": 94,
+      "maxMarks": 100,
+      "percentage": 94,
+      "grade": "A+",
+      "passed": true,
+      "published": true,
+      "remarks": "Good analytical performance"
+    },
+    {
+      "id": "res_exsub_2_stu_4",
+      "examinationId": "exam_mid_fall",
+      "examSubjectId": "exsub_2",
+      "subjectId": "sub_cs302",
+      "studentId": "stu_4",
+      "marksObtained": 96,
+      "maxMarks": 100,
+      "percentage": 96,
+      "grade": "A+",
+      "passed": true,
+      "published": true,
+      "remarks": "Good analytical performance"
+    },
+    {
+      "id": "res_exsub_3_stu_4",
+      "examinationId": "exam_mid_fall",
+      "examSubjectId": "exsub_3",
+      "subjectId": "sub_cs303",
+      "studentId": "stu_4",
+      "marksObtained": 90,
+      "maxMarks": 100,
+      "percentage": 90,
+      "grade": "A+",
+      "passed": true,
+      "published": true,
+      "remarks": "Good analytical performance"
+    },
+    {
+      "id": "res_exsub_1_stu_5",
+      "examinationId": "exam_mid_fall",
+      "examSubjectId": "exsub_1",
+      "subjectId": "sub_cs301",
+      "studentId": "stu_5",
+      "marksObtained": 64,
+      "maxMarks": 100,
+      "percentage": 64,
+      "grade": "B",
+      "passed": true,
+      "published": true,
+      "remarks": "Good analytical performance"
+    },
+    {
+      "id": "res_exsub_2_stu_5",
+      "examinationId": "exam_mid_fall",
+      "examSubjectId": "exsub_2",
+      "subjectId": "sub_cs302",
+      "studentId": "stu_5",
+      "marksObtained": 58,
+      "maxMarks": 100,
+      "percentage": 58,
+      "grade": "C",
+      "passed": true,
+      "published": true,
+      "remarks": "Good analytical performance"
+    },
+    {
+      "id": "res_exsub_3_stu_5",
+      "examinationId": "exam_mid_fall",
+      "examSubjectId": "exsub_3",
+      "subjectId": "sub_cs303",
+      "studentId": "stu_5",
+      "marksObtained": 69,
+      "maxMarks": 100,
+      "percentage": 69,
+      "grade": "B",
+      "passed": true,
+      "published": true,
+      "remarks": "Good analytical performance"
+    }
+  ],
+  "feeStructures": [
+    {
+      "id": "fee_cs_sem5",
+      "title": "B.Tech CSE Tuition — Semester 5",
+      "amount": 4500,
+      "dueDate": "2026-12-19",
+      "frequency": "Semester",
+      "courseId": "course_btech_cs",
+      "academicYearId": "ay_2026"
+    },
+    {
+      "id": "fee_ds_sem1",
+      "title": "M.Sc Data Science Tuition — Term 1",
+      "amount": 5200,
+      "dueDate": "2026-12-14",
+      "frequency": "Semester",
+      "courseId": "course_msc_ds",
+      "academicYearId": "ay_2026"
+    },
+    {
+      "id": "fee_ec_sem3",
+      "title": "B.Tech ECE Tuition & Lab Fee",
+      "amount": 4200,
+      "dueDate": "2026-11-29",
+      "frequency": "Semester",
+      "courseId": "course_btech_ec",
+      "academicYearId": "ay_2026"
+    },
+    {
+      "id": "fee_bba_sem1",
+      "title": "BBA Foundation Tuition",
+      "amount": 3400,
+      "dueDate": "2026-12-24",
+      "frequency": "Semester",
+      "courseId": "course_bba",
+      "academicYearId": "ay_2026"
+    }
+  ],
+  "studentFees": [
+    {
+      "id": "sfee_stu_1",
+      "studentId": "stu_1",
+      "feeStructureId": "fee_cs_sem5",
+      "title": "B.Tech CSE Tuition — Semester 5",
+      "totalAmount": 4500,
+      "paidAmount": 4500,
+      "dueDate": "2026-12-19",
+      "status": "PAID",
+      "payments": [
+        {
+          "id": "pay_stu_1_1",
+          "receiptNumber": "RCP-2026-0101",
+          "studentFeeId": "sfee_stu_1",
+          "amount": 4500,
+          "method": "Bank Transfer",
+          "referenceNo": "TXN-88210",
+          "paidAt": "2026-12-02T11:30:00.000Z",
+          "notes": "Full semester settlement"
+        }
+      ]
+    },
+    {
+      "id": "sfee_stu_2",
+      "studentId": "stu_2",
+      "feeStructureId": "fee_cs_sem5",
+      "title": "B.Tech CSE Tuition — Semester 5",
+      "totalAmount": 4500,
+      "paidAmount": 2250,
+      "dueDate": "2026-12-19",
+      "status": "PARTIALLY_PAID",
+      "payments": [
+        {
+          "id": "pay_stu_2_1",
+          "receiptNumber": "RCP-2026-0102",
+          "studentFeeId": "sfee_stu_2",
+          "amount": 2250,
+          "method": "Campus Cash Desk",
+          "referenceNo": "TXN-88211",
+          "paidAt": "2026-12-01T11:30:00.000Z",
+          "notes": "First installment"
+        }
+      ]
+    },
+    {
+      "id": "sfee_stu_3",
+      "studentId": "stu_3",
+      "feeStructureId": "fee_cs_sem5",
+      "title": "B.Tech CSE Tuition — Semester 5",
+      "totalAmount": 4500,
+      "paidAmount": 0,
+      "dueDate": "2026-12-19",
+      "status": "PENDING",
+      "payments": []
+    },
+    {
+      "id": "sfee_stu_4",
+      "studentId": "stu_4",
+      "feeStructureId": "fee_cs_sem5",
+      "title": "B.Tech CSE Tuition — Semester 5",
+      "totalAmount": 4500,
+      "paidAmount": 4500,
+      "dueDate": "2026-12-19",
+      "status": "PAID",
+      "payments": [
+        {
+          "id": "pay_stu_4_1",
+          "receiptNumber": "RCP-2026-0104",
+          "studentFeeId": "sfee_stu_4",
+          "amount": 4500,
+          "method": "Campus Cash Desk",
+          "referenceNo": "TXN-88213",
+          "paidAt": "2026-11-29T11:30:00.000Z",
+          "notes": "Full semester settlement"
+        }
+      ]
+    },
+    {
+      "id": "sfee_stu_5",
+      "studentId": "stu_5",
+      "feeStructureId": "fee_cs_sem5",
+      "title": "B.Tech CSE Tuition — Semester 5",
+      "totalAmount": 4500,
+      "paidAmount": 2250,
+      "dueDate": "2026-12-19",
+      "status": "PARTIALLY_PAID",
+      "payments": [
+        {
+          "id": "pay_stu_5_1",
+          "receiptNumber": "RCP-2026-0105",
+          "studentFeeId": "sfee_stu_5",
+          "amount": 2250,
+          "method": "Bank Transfer",
+          "referenceNo": "TXN-88214",
+          "paidAt": "2026-11-28T11:30:00.000Z",
+          "notes": "First installment"
+        }
+      ]
+    },
+    {
+      "id": "sfee_stu_6",
+      "studentId": "stu_6",
+      "feeStructureId": "fee_ds_sem1",
+      "title": "M.Sc Data Science Tuition — Term 1",
+      "totalAmount": 5200,
+      "paidAmount": 0,
+      "dueDate": "2026-12-14",
+      "status": "PENDING",
+      "payments": []
+    },
+    {
+      "id": "sfee_stu_7",
+      "studentId": "stu_7",
+      "feeStructureId": "fee_ds_sem1",
+      "title": "M.Sc Data Science Tuition — Term 1",
+      "totalAmount": 5200,
+      "paidAmount": 5200,
+      "dueDate": "2026-12-14",
+      "status": "PAID",
+      "payments": [
+        {
+          "id": "pay_stu_7_1",
+          "receiptNumber": "RCP-2026-0107",
+          "studentFeeId": "sfee_stu_7",
+          "amount": 5200,
+          "method": "Bank Transfer",
+          "referenceNo": "TXN-88216",
+          "paidAt": "2026-11-26T11:30:00.000Z",
+          "notes": "Full semester settlement"
+        }
+      ]
+    },
+    {
+      "id": "sfee_stu_8",
+      "studentId": "stu_8",
+      "feeStructureId": "fee_ec_sem3",
+      "title": "B.Tech ECE Tuition & Lab Fee",
+      "totalAmount": 4200,
+      "paidAmount": 2100,
+      "dueDate": "2026-11-29",
+      "status": "PARTIALLY_PAID",
+      "payments": [
+        {
+          "id": "pay_stu_8_1",
+          "receiptNumber": "RCP-2026-0108",
+          "studentFeeId": "sfee_stu_8",
+          "amount": 2100,
+          "method": "Campus Cash Desk",
+          "referenceNo": "TXN-88217",
+          "paidAt": "2026-11-25T11:30:00.000Z",
+          "notes": "First installment"
+        }
+      ]
+    },
+    {
+      "id": "sfee_stu_9",
+      "studentId": "stu_9",
+      "feeStructureId": "fee_ec_sem3",
+      "title": "B.Tech ECE Tuition & Lab Fee",
+      "totalAmount": 4200,
+      "paidAmount": 0,
+      "dueDate": "2026-11-29",
+      "status": "OVERDUE",
+      "payments": []
+    },
+    {
+      "id": "sfee_stu_10",
+      "studentId": "stu_10",
+      "feeStructureId": "fee_bba_sem1",
+      "title": "BBA Foundation Tuition",
+      "totalAmount": 3400,
+      "paidAmount": 3400,
+      "dueDate": "2026-12-24",
+      "status": "PAID",
+      "payments": [
+        {
+          "id": "pay_stu_10_1",
+          "receiptNumber": "RCP-2026-0110",
+          "studentFeeId": "sfee_stu_10",
+          "amount": 3400,
+          "method": "Campus Cash Desk",
+          "referenceNo": "TXN-88219",
+          "paidAt": "2026-11-23T11:30:00.000Z",
+          "notes": "Full semester settlement"
+        }
+      ]
+    }
+  ],
+  "timetables": [
+    {
+      "id": "tt_1",
+      "dayOfWeek": "Monday",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "room": "Tech Block 301",
+      "classId": "cls_cse_3a",
+      "subjectId": "sub_cs301",
+      "teacherId": "tch_1"
+    },
+    {
+      "id": "tt_2",
+      "dayOfWeek": "Monday",
+      "startTime": "10:15",
+      "endTime": "11:15",
+      "room": "Tech Block 301",
+      "classId": "cls_cse_3a",
+      "subjectId": "sub_cs302",
+      "teacherId": "tch_1"
+    },
+    {
+      "id": "tt_3",
+      "dayOfWeek": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "room": "CS Lab 2",
+      "classId": "cls_cse_3a",
+      "subjectId": "sub_cs303",
+      "teacherId": "tch_2"
+    },
+    {
+      "id": "tt_4",
+      "dayOfWeek": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:30",
+      "room": "Tech Block 301",
+      "classId": "cls_cse_3a",
+      "subjectId": "sub_cs301",
+      "teacherId": "tch_1"
+    },
+    {
+      "id": "tt_5",
+      "dayOfWeek": "Thursday",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "room": "Tech Block 301",
+      "classId": "cls_cse_3a",
+      "subjectId": "sub_cs302",
+      "teacherId": "tch_1"
+    },
+    {
+      "id": "tt_6",
+      "dayOfWeek": "Friday",
+      "startTime": "10:15",
+      "endTime": "11:15",
+      "room": "CS Lab 2",
+      "classId": "cls_cse_3a",
+      "subjectId": "sub_cs303",
+      "teacherId": "tch_2"
+    },
+    {
+      "id": "tt_7",
+      "dayOfWeek": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:30",
+      "room": "AI Lab 104",
+      "classId": "cls_ds_1a",
+      "subjectId": "sub_ds401",
+      "teacherId": "tch_2"
+    },
+    {
+      "id": "tt_8",
+      "dayOfWeek": "Tuesday",
+      "startTime": "10:15",
+      "endTime": "11:15",
+      "room": "Hardware Wing 202",
+      "classId": "cls_ece_2a",
+      "subjectId": "sub_ec201",
+      "teacherId": "tch_3"
+    },
+    {
+      "id": "tt_9",
+      "dayOfWeek": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "room": "Commerce Hall 108",
+      "classId": "cls_bba_1a",
+      "subjectId": "sub_ba101",
+      "teacherId": "tch_4"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "asg_1",
+      "title": "Graph Shortest Path & Dynamic Programming Lab",
+      "description": "Implement Dijkstra and Bellman-Ford algorithms with asymptotic time complexity benchmarks on sparse graphs.",
+      "dueDate": "2026-12-08",
+      "maxScore": 100,
+      "attachmentName": "CS301_Assignment_Brief.pdf",
+      "classId": "cls_cse_3a",
+      "subjectId": "sub_cs301",
+      "teacherId": "tch_1",
+      "createdAt": "2026-11-29"
+    },
+    {
+      "id": "asg_2",
+      "title": "PostgreSQL Normalization & Indexing Schema",
+      "description": "Design a 3NF relational schema with composite B-Tree indexes and explain query execution plans.",
+      "dueDate": "2026-12-11",
+      "maxScore": 50,
+      "attachmentName": "CS302_Schema_Spec.pdf",
+      "classId": "cls_cse_3a",
+      "subjectId": "sub_cs302",
+      "teacherId": "tch_1",
+      "createdAt": "2026-12-01"
+    },
+    {
+      "id": "asg_3",
+      "title": "Gradient Descent & Feature Scaling Notebook",
+      "description": "Compare L1/L2 regularization across cross-validation folds using Python.",
+      "dueDate": "2026-12-10",
+      "maxScore": 100,
+      "classId": "cls_ds_1a",
+      "subjectId": "sub_ds401",
+      "teacherId": "tch_2",
+      "createdAt": "2026-12-02"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "subm_1",
+      "assignmentId": "asg_1",
+      "studentId": "stu_1",
+      "content": "Completed both Dijkstra (min-heap) and Bellman-Ford implementations with benchmark plots attached.",
+      "fileName": "aarav_patel_graph_lab.zip",
+      "score": 94,
+      "feedback": "Clean heap implementation and clear complexity analysis.",
+      "status": "GRADED",
+      "submittedAt": "2026-12-03"
+    },
+    {
+      "id": "subm_2",
+      "assignmentId": "asg_1",
+      "studentId": "stu_2",
+      "content": "Submitted full source code and edge-case test suite for negative weight cycles.",
+      "fileName": "ananya_sharma_dp_lab.zip",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-12-04"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann_1",
+      "title": "Fall 2026 Mid-Term Results Published",
+      "content": "Published report cards for CSE-3A Mid-Term Assessments are now live in the Student Portal under My Results.",
+      "targetRole": "ALL",
+      "priority": "IMPORTANT",
+      "authorId": "usr_admin_1",
+      "authorName": "Dr. Aravind Kulkarni",
+      "publishedAt": "2026-12-03T21:34:18.578Z"
+    },
+    {
+      "id": "ann_2",
+      "title": "Semester Fee Payment Window Reminder",
+      "content": "Students with pending or partially paid tuition balances are requested to settle dues before the due date to avoid late surcharges.",
+      "targetRole": "STUDENT",
+      "priority": "URGENT",
+      "authorId": "usr_admin_1",
+      "authorName": "Dr. Aravind Kulkarni",
+      "publishedAt": "2026-12-03T02:34:18.578Z"
+    },
+    {
+      "id": "ann_3",
+      "title": "Faculty Grading & Attendance Audit Meeting",
+      "content": "Department heads and faculty members will convene Friday at 3:30 PM in Conference Room B for semester syllabus progress review.",
+      "targetRole": "TEACHER",
+      "priority": "NORMAL",
+      "authorId": "usr_admin_1",
+      "authorName": "Dr. Aravind Kulkarni",
+      "publishedAt": "2026-12-02T02:34:18.578Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1",
+      "userId": "usr_stu_1",
+      "title": "Assignment Graded: CS301 Lab",
+      "message": "Dr. Sarah Jenkins graded your submission: 94/100.",
+      "type": "SUCCESS",
+      "isRead": false,
+      "createdAt": "2026-12-04T01:04:18.578Z"
+    },
+    {
+      "id": "notif_2",
+      "userId": "usr_stu_1",
+      "title": "Mid-Term Report Card Available",
+      "message": "Your Fall 2026 Mid-Term examination results have been published.",
+      "type": "INFO",
+      "isRead": false,
+      "createdAt": "2026-12-03T21:34:18.578Z"
+    },
+    {
+      "id": "notif_3",
+      "userId": "usr_tch_1",
+      "title": "New Assignment Submission",
+      "message": "Ananya Sharma submitted Graph Shortest Path & Dynamic Programming Lab.",
+      "type": "INFO",
+      "isRead": false,
+      "createdAt": "2026-12-04T01:49:18.578Z"
+    },
+    {
+      "id": "notif_4",
+      "userId": "usr_admin_1",
+      "title": "Overdue Fee Alert",
+      "message": "2 student fee accounts are currently overdue for the 2026-2027 academic term.",
+      "type": "WARNING",
+      "isRead": false,
+      "createdAt": "2026-12-04T00:34:18.578Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud_1c56cf5f3068",
+      "userId": "usr_admin_1",
+      "actorEmail": "admin@edumanage.edu",
+      "action": "LOGIN",
+      "entity": "User",
+      "entityId": "usr_admin_1",
+      "details": "ADMIN signed in",
+      "createdAt": "2026-12-04T03:29:36.136Z"
+    },
+    {
+      "id": "aud_42e00ddb4e4a",
+      "userId": "usr_admin_1",
+      "actorEmail": "admin@edumanage.edu",
+      "action": "LOGIN",
+      "entity": "User",
+      "entityId": "usr_admin_1",
+      "details": "ADMIN signed in",
+      "createdAt": "2026-12-04T03:25:19.844Z"
+    },
+    {
+      "id": "aud_15b24f311ec3",
+      "userId": "usr_admin_1",
+      "actorEmail": "admin@edumanage.edu",
+      "action": "LOGIN",
+      "entity": "User",
+      "entityId": "usr_admin_1",
+      "details": "ADMIN signed in",
+      "createdAt": "2026-12-04T03:20:38.009Z"
+    },
+    {
+      "id": "aud_3a4d91496e15",
+      "userId": "usr_admin_1",
+      "actorEmail": "admin@edumanage.edu",
+      "action": "LOGIN",
+      "entity": "User",
+      "entityId": "usr_admin_1",
+      "details": "ADMIN signed in",
+      "createdAt": "2026-12-04T03:20:30.878Z"
+    },
+    {
+      "id": "aud_0bb1891b07ff",
+      "userId": "usr_admin_1",
+      "actorEmail": "admin@edumanage.edu",
+      "action": "LOGIN",
+      "entity": "User",
+      "entityId": "usr_admin_1",
+      "details": "ADMIN signed in",
+      "createdAt": "2026-12-04T02:34:18.625Z"
+    },
+    {
+      "id": "aud_1",
+      "userId": "usr_admin_1",
+      "actorEmail": "admin@edumanage.edu",
+      "action": "PUBLISH_RESULTS",
+      "entity": "Examination",
+      "entityId": "exam_mid_fall",
+      "details": "Published Fall 2026 Mid-Term results for CSE-3A",
+      "createdAt": "2026-12-03T21:34:18.578Z"
+    },
+    {
+      "id": "aud_2",
+      "userId": "usr_tch_1",
+      "actorEmail": "teacher@edumanage.edu",
+      "action": "MARK_ATTENDANCE",
+      "entity": "Attendance",
+      "entityId": "cls_cse_3a",
+      "details": "Recorded daily attendance for CSE-3A (5 students)",
+      "createdAt": "2026-12-03T23:34:18.578Z"
+    }
+  ],
+  "settings": {
+    "institutionName": "EduManage Institute of Technology",
+    "institutionCode": "EMIT-2026",
+    "address": "450 Innovation Campus Drive, Academic District",
+    "contactEmail": "registrar@edumanage.edu",
+    "allowSelfRegistration": true,
+    "defaultCurrency": "USD",
+    "gradingScale": [
+      {
+        "grade": "A+",
+        "minPercentage": 90,
+        "maxPercentage": 100,
+        "gpa": 4,
+        "label": "Outstanding"
+      },
+      {
+        "grade": "A",
+        "minPercentage": 80,
+        "maxPercentage": 89.99,
+        "gpa": 3.7,
+        "label": "Excellent"
+      },
+      {
+        "grade": "B+",
+        "minPercentage": 70,
+        "maxPercentage": 79.99,
+        "gpa": 3.3,
+        "label": "Very Good"
+      },
+      {
+        "grade": "B",
+        "minPercentage": 60,
+        "maxPercentage": 69.99,
+        "gpa": 3,
+        "label": "Good"
+      },
+      {
+        "grade": "C",
+        "minPercentage": 50,
+        "maxPercentage": 59.99,
+        "gpa": 2.3,
+        "label": "Satisfactory"
+      },
+      {
+        "grade": "D",
+        "minPercentage": 40,
+        "maxPercentage": 49.99,
+        "gpa": 1.7,
+        "label": "Pass"
+      },
+      {
+        "grade": "F",
+        "minPercentage": 0,
+        "maxPercentage": 39.99,
+        "gpa": 0,
+        "label": "Fail"
+      }
+    ]
+  },
+  "contactInquiries": []
+}
